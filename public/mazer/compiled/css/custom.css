@@ -1,0 +1,39 @@
+/* Side bar css */
+.sidebar-wrapper {
+    width: 250px;
+}
+.sidebar-wrapper .menu .sidebar-item.active>.sidebar-link {
+    background-color: #41bbdd82;
+    border-left: 4px solid #027899;
+    margin-left: 13px;
+}
+.sidebar-wrapper .menu .sidebar-item.active>.sidebar-link svg, .sidebar-wrapper .menu .sidebar-item.active>.sidebar-link i {
+    fill: #fff;
+    color: #027899;
+}
+.sidebar-wrapper .menu .sidebar-item.active>.sidebar-link span {
+    color: #027899;
+}
+.sidebar-wrapper .sidebar-header img {
+    height: 4.2rem;
+}
+.navbar-fixed .navbar-top{
+    background-color: #9edceec2;
+    padding: 0.5rem 1.5rem;
+    height: 61px;
+}
+/* Main Section */
+@media screen and (min-width: 1200px) {
+    #sidebar~#main {
+        margin-left: 230px;
+    }
+}
+h5.heading-custom {
+    font-size: 24px;
+}
+.span_ul{
+    text-decoration: underline;
+}
+h5.sub-heading-custom {
+    font-size: 22px;
+}
